@@ -1,0 +1,8 @@
+insightface
+onnxruntime
+onnxruntime-gpu; platform_system == "Windows" and platform_machine == "AMD64"
+opencv-python
+numpy
+pyyaml
+tqdm
+scikit-learn

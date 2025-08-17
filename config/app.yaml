@@ -1,0 +1,8 @@
+model: buffalo_l
+providers:
+  - CUDAExecutionProvider
+  - CPUExecutionProvider
+min_score: 0.30
+threshold: 0.45
+det_size: [640, 640]
+tta_flip: true
